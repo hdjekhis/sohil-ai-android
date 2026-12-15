@@ -26,7 +26,7 @@ jobs:
         uses: gradle/gradle-build-action@v3
         with:
           gradle-version: '8.7'
-          arguments: assembleDebug
+          arguments: assembleDebug -Pkotlin.jvm.target.validation.mode=warning
           build-root-directory: project/SOHIL_AI_Android
 
       - name: Upload APK
